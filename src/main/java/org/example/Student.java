@@ -1,3 +1,5 @@
+package org.example;
+
 import lombok.AccessLevel;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
@@ -36,8 +38,7 @@ public class Student {
      * @param department the department of the student
      */
 
-    public Student(String studentName, Gender gender,
-                   Address address, Department department) {
+    public Student(String studentName, Gender gender, Address address, Department department) {
 
         this.studentId = String.format("S%06d", nextId);
         this.studentName = studentName;
@@ -48,4 +49,6 @@ public class Student {
 
         nextId++;
     }
+
+
 }

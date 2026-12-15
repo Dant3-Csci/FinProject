@@ -1,3 +1,5 @@
+package org.example;
+
 import lombok.Getter;
 import lombok.ToString;
 
@@ -33,8 +35,7 @@ public class Assignment {
      * @param numberOfStudents the number of students in the assignment
      */
 
-    public Assignment(String assignmentName, double weight,
-                      int numberOfStudents) {
+    public Assignment(String assignmentName, double weight, int numberOfStudents) {
 
         this.assignmentId = String.format("A%02d", nextId);
         this.assignmentName = assignmentName;

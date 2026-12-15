@@ -1,3 +1,5 @@
+package org.example;
+
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.ToString;
