@@ -3,6 +3,7 @@ package org.example;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.Setter;
+import util.Util;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -41,7 +42,7 @@ public class Course {
 
         this.courseId = String.format("C-%s-%02d", department.getDepartmentId(), nextId);
 
-        this.courseName = courseName;
+        this.courseName = Util.toTitleCase(courseName);
         this.credits = credits;
         this.department = department;
 
@@ -64,6 +65,7 @@ public class Course {
         for (int i = 0; i < assignments.size(); i++) {
             totalWeight += assignments.get(i).getWeight();
         }
+
         return Math.abs(totalWeight - 100) < 0.000001;
     }
 
@@ -124,7 +126,9 @@ public class Course {
 
             if (complete) {
                 averages[i] = (int) Math.round(total);
+
             } else {
+
                 averages[i] = -1;
             }
         }
@@ -168,7 +172,9 @@ public class Course {
 
             if (averages[i] == -1) {
                 finalScores.set(i, null);
+
             } else {
+
                 finalScores.set(i, averages[i]);
             }
         }
@@ -182,7 +188,6 @@ public class Course {
     public void displayScores() {
 
         System.out.printf("Course: %s(%s)%n", courseName, courseId);
-
         System.out.printf("%-25s", "");
 
         for (int i = 0; i < assignments.size(); i++) {
@@ -201,14 +206,18 @@ public class Course {
 
                 if (score == null) {
                     System.out.printf("%15s", "-");
+
                 } else {
+
                     System.out.printf("%15d", score);
                 }
             }
 
             if (finalScores.get(i) == null) {
                 System.out.printf("%15s%n", "-");
+
             } else {
+
                 System.out.printf("%15d%n", finalScores.get(i));
             }
         }
@@ -218,10 +227,8 @@ public class Course {
         for (int i = 0; i < assignments.size(); i++) {
 
             double average = assignments.get(i).calcAssignmentAvg();
-
             System.out.printf("%15.0f", average);
         }
-
         System.out.println();
     }
 

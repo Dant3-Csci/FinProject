@@ -3,6 +3,7 @@ package org.example;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.ToString;
+import util.Util;
 
 /**
  * Represents a department with an automatically generated department ID and a validated department name.
@@ -51,9 +52,11 @@ public class Department {
 
         if (isDepartmentNameValid(departmentName)) {
             this.departmentId = String.format("D%02d", nextId);
-            this.departmentName = departmentName;
+            this.departmentName = Util.toTitleCase(departmentName);
             nextId++;
+
         } else {
+
             this.departmentId = null;
             this.departmentName = null;
         }
