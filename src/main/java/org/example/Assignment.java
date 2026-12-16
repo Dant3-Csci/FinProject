@@ -30,12 +30,12 @@ public class Assignment {
 
     /**
      * Constructor for assignment based on weight, score, name and Id
+     *
      * @param assignmentName the name of the assignment
-     * @param weight the percentage weight of the assignment
-     * @param numberOfStudents the number of students in the assignment
+     * @param weight         the percentage weight of the assignment
      */
 
-    public Assignment(String assignmentName, double weight, int numberOfStudents) {
+    public Assignment(String assignmentName, double weight) {
 
         this.assignmentId = String.format("A%02d", nextId);
         this.assignmentName = assignmentName;

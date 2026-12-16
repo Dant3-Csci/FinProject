@@ -22,8 +22,6 @@ public class Student {
     private Address address;
     private Department department;
 
-    // Will be amended with class "course"
-
     @Setter(AccessLevel.NONE)
     private List<Course> registeredCourses;
 
