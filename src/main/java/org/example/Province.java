@@ -1,3 +1,5 @@
+package org.example;
+
 /**
  * Represents abbreviations of the ten Canadian provinces
  */
