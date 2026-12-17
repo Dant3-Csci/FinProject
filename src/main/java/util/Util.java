@@ -13,12 +13,12 @@ public class Util {
         }
 
         if (str.isBlank()) {
-            return " ";
+            return "";
         }
 
-        String[] words = str.trim().split(" + ");
+        String[] words = str.trim().split(" +");
 
-        String result = " ";
+        String result = "";
 
         for (int i = 0; i < words.length; i++) {
 
