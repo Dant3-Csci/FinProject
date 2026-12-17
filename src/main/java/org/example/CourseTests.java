@@ -118,7 +118,6 @@ public class CourseTests {
     /**
      * Tests that an assignment added after registration provides a null score for the existing student.
      */
-
     @Test
     public void testAssignmentAfterRegistration() {
         course.registerStudent(student);
