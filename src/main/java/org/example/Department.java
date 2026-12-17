@@ -48,6 +48,7 @@ public class Department {
      * If name is valid, department ID is generated. Otherwise, both fields are set to null
      * @param departmentName the name of the department
      */
+
     public Department(String departmentName) {
 
         if (isDepartmentNameValid(departmentName)) {

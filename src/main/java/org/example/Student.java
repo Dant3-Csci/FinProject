@@ -30,7 +30,7 @@ public class Student {
     private static int nextId = 1;
 
     /**
-     * Constructor for a strudent. Automatically generates a student ID and creates an empty list of registered courses.
+     * Constructor for a student. Automatically generates a student ID and creates an empty list of registered courses.
      * @param studentName the name of the student
      * @param gender the gender of the student
      * @param address the address of the student
@@ -48,6 +48,12 @@ public class Student {
 
         nextId++;
     }
+    /**
+     * Updates the student's name in title case.
+     * @param studentName the new student name
+     */
 
-
+    public void setStudentName(String studentName) {
+        this.studentName = Util.toTitleCase(studentName);
+    }
 }

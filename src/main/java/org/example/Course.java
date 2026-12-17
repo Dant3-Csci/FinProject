@@ -54,8 +54,17 @@ public class Course {
     }
 
     /**
+     * Updates the course name in title case.
+     * @param courseName the new course name
+     */
+
+    public void setCourseName(String courseName) {
+        this.courseName = Util.toTitleCase(courseName);
+    }
+
+    /**
      * Checks whether the total weight of all assignment is = to 100%
-     * @return true if the total weight is 100, false otherwise
+     * @return true if the total weight is 100, otherwise false
      */
 
     public boolean isAssignmentWeightValid() {
