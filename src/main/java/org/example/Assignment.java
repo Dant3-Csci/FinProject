@@ -30,9 +30,8 @@ public class Assignment {
 
     /**
      * Constructor for assignment based on weight, score, name and Id
-     *
      * @param assignmentName the name of the assignment
-     * @param weight         the percentage weight of the assignment
+     * @param weight the percentage weight of the assignment
      */
 
     public Assignment(String assignmentName, double weight) {
@@ -43,15 +42,12 @@ public class Assignment {
         this.scores = new ArrayList<>();
 
         nextId++;
-
-        for (int i = 0; i < numberOfStudents; i++) {
-            scores.add(0);
-        }
     }
 
+
     /**
-     * Calculates the average score of all student for the assignment
-     * @return the average score, or 0.0 if the list is empty
+     * Calculates the average score of all students for the assignment ignoring nulls
+     * @return an average score or 0.0 if there are no valid scores
      */
 
     public double calcAssignmentAvg() {
@@ -61,13 +57,22 @@ public class Assignment {
         }
 
         double sum = 0;
+        int count = 0;
 
         for (int i = 0; i < scores.size(); i++) {
-            sum += scores.get(i);
+            if (scores.get(i) != null) {
+                sum += scores.get(i);
+                count++;
+            }
         }
 
-        return sum / scores.size();
+        if (count == 0) {
+            return 0.0;
+        }
+
+        return sum / count;
     }
+
 
     /**
      * Generates a random score for each student according to the specified score distribution.
