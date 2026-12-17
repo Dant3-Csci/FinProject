@@ -5,12 +5,20 @@ Unit testing is included.
 
 The code allows for:
 Student course registration/removal
+
 Department and course management
+
 Assignment creation and weight attribution
+
 Assignmenet weight + student average calculation
+
 String formatting
+
 And finally, identification code generation
 
+
 The project uses Maven, v.26.0.2 (amazon Coretto)
+
 Lombok and JUnit dependancies
+
 GitHub
