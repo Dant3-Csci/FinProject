@@ -1,7 +1,14 @@
 # FinalProject
+
+Created by Ty Carter
+
+student n. 2686251
+
+
   ## Description
 This project is a student and course management system made in Intellij, in Java. The porject makes use of OOP principles to manage the classes of students, departments, courses, assignmenents and addresses.
 Unit testing is included.
+
 
 ### The code allows for:
 
@@ -16,6 +23,7 @@ Assignmenet weight + student average calculation
 String formatting
 
 And finally, identification code generation
+
 
 ### Software/ programs used:
 
